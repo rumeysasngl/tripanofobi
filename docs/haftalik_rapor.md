@@ -6,7 +6,7 @@
 
 ---
 
-### 📊 Bilimsel Değerlendirme ve Bulgular (Hoca Kriterlerine Göre)
+### 📊 Bilimsel Değerlendirme ve Bulgular 
 1. **Veri Kaynağı:** Bu çalışmada ders yönergelerine tam uyumlu olarak doğrudan katılımcılardan (Google Forms, anket veya görüşme yoluyla) veri toplanmamış; PubMed tabanlı literatür taraması sonucu elde edilen ve iğne korkusunu ölçen 5 adet bağımsız, hakemli bilimsel yayının ikincil verileri referans alınmıştır.
 2. **Ölçüm Birimi:** Analiz edilen bağımsız ve bağımlı değişkenler (kadın fobi oranı, çocukluk travma etkisi, genel prevalans) hakemli makalelerin bulgularındaki yüzde (%) ve frekans dağılım birimleri cinsinden sisteme entegre edilmiştir.
 3. **Temel Bulgu:** Yapılan betimsel analiz ve kütüphane çıktısı (Matplotlib grafik modellemesi) sonucunda, incelenen tüm yayınlarda tripanofobinin başlangıç noktasının %80'in üzerinde çocukluk dönemi öğrenilmiş travmatik deneyimlere dayandığı ve kadın cinsiyetinde etki düzeyinin erkeklere oranla istatistiksel olarak daha yüksek seyretmektedir.
