@@ -1,0 +1,29 @@
+name: Python Otomatik Test Süreci (CI)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  pytest-calistir:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Depo Kodlarını Çek
+      uses: actions/checkout@v4
+
+    - name: Python 3.11 Kurulumu
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+
+    - name: Gerekli Kütüphaneleri Yükle
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+    - name: Pytest Birim ve Entegrasyon Testlerini Çalıştır
+      run: |
+        pytest -v
