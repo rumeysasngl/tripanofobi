@@ -53,3 +53,31 @@ Bu diyagram, projenin temel iş sürecini, ikincil verilerin işlenme adımları
 **Diyagram Açıklaması:**
 Bu diyagram, projenin ikincil veri analiz süreçlerinde kullanılan temel veri varlıklarını, bu varlıkların sakladığı öznitelikleri (Attribute) ve aralarındaki yapısal ilişkileri kavramsal düzeyde modellemektedir. Ders notlarında belirtilen metodolojik uyarılar dikkate alınarak, diyagram statik veri yapısını netleştirmek adına fonksiyonel metotlar barındırmayacak şekilde tasarlanmıştır. Model; ikincil veri kaynaklarının künyesini ve dağılımlarını tutan `BilimselYayinReferans`, bilgisayar ortamında simüle edilen örneklemi temsil eden `SimuleHastaProfili` ve nihai istatistiksel çıktıları (korelasyon katsayısı, p-değeri vb.) muhafaza eden `MFIS_AnalizSonucu` sınıflarından oluşmaktadır.
 
+---
+
+## 🛠️ Kurulum, Çalıştırma ve Test Talimatları
+
+Bu projeyi yerel bilgisayarınızda çalıştırmak ve otomatik testleri yürütmek için aşağıdaki adımları izleyebilirsiniz:
+
+### 1. Gereksinimler ve Kütüphaneler
+Proje **Python 3.11+** sürümü ile geliştirilmiştir. Kullanılan temel açık kaynak kütüphaneler (`requirements.txt`):
+* `pandas` & `numpy` (İkincil veri işleme ve sentetik veri seti üretimi)
+* `scikit-learn` & `scipy` (Karar Ağacı sınıflandırması ve Pearson korelasyon testleri)
+* `matplotlib` (Veri görselleştirme ve karar ağacı çizimi)
+* `pytest` (Birim, sınır değer ve entegrasyon test otomasyonu)
+
+### 2. Kurulum Adımları
+Depoyu bilgisayarınıza klonlayın ve gerekli kütüphaneleri yükleyin:
+```bash
+git clone https://github.com
+cd tripanofobi
+pip install -r requirements.txt
+```
+
+### 3. Testlerin Çalıştırılması (PyTest)
+Yazılım doğrulama ve kalite testlerini çalıştırmak için terminalde şu komutu yürütün:
+```bash
+python -m pytest -v
+```
+*(Ayrıca depoya yapılan her güncellemede testler **GitHub Actions** üzerinden otomatik olarak çalıştırılmaktadır).*
+
