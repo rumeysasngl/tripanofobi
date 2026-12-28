@@ -69,7 +69,7 @@ Proje **Python 3.11+** sürümü ile geliştirilmiştir. Kullanılan temel açı
 ### 2. Kurulum Adımları
 Depoyu bilgisayarınıza klonlayın ve gerekli kütüphaneleri yükleyin:
 ```bash
-git clone https://github.com
+git clone https://github.com/rumeysasngl/tripanofobi.git
 cd tripanofobi
 pip install -r requirements.txt
 ```
